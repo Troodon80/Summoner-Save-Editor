@@ -25,6 +25,7 @@ This project provides a Windows Forms GUI save-game editor for Summoner (2001 PC
 
 - **Container Editing**
   - Modify the contents of existing containers which have been dropped by enemies
+  - Note that containers with only gold in them will always reset to 1 gold when reloading a save; this has nothing to do with the editor, this is a game bug
 
 - **Quest Visibility**
   - Enable or disable quests' visibility (note: does not affect quest progress)
